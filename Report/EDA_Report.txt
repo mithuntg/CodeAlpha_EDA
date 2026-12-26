@@ -1,0 +1,27 @@
+CODEALPHA - EXPLORATORY DATA ANALYSIS REPORT
+==================================================
+Total rows: 1000
+Total columns: 6
+Duplicate rows remaining: 0
+
+Missing values:
+Title        0
+Title_URL    0
+Image        0
+Price        0
+instock      0
+btn          0
+
+Statistical summary:
+                           Title                                                                  Title_URL                                                                              Image       Price                                 instock            btn
+count                       1000                                                                       1000                                                                               1000  1000.00000                                    1000           1000
+unique                       992                                                                       1000                                                                               1000         NaN                                       1              1
+top     Harry Potter and the ...  https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html  https://books.toscrape.com/media/cache/2c/da/2cdad67c44b002e7ead0cc35693c0e8b.jpg         NaN  \n    \n    \n        In stock\n    \n  Add to basket
+freq                           6                                                                          1                                                                                  1         NaN                                    1000           1000
+mean                         NaN                                                                        NaN                                                                                NaN    35.07035                                     NaN            NaN
+std                          NaN                                                                        NaN                                                                                NaN    14.44669                                     NaN            NaN
+min                          NaN                                                                        NaN                                                                                NaN    10.00000                                     NaN            NaN
+25%                          NaN                                                                        NaN                                                                                NaN    22.10750                                     NaN            NaN
+50%                          NaN                                                                        NaN                                                                                NaN    35.98000                                     NaN            NaN
+75%                          NaN                                                                        NaN                                                                                NaN    47.45750                                     NaN            NaN
+max                          NaN                                                                        NaN                                                                                NaN    59.99000                                     NaN            NaN
